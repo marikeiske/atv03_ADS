@@ -1,3 +1,11 @@
+# Streamlit Applications — ADS Coursework
+
+Three independent Python applications under `python/`: `analisador.py` analyzes text and word frequencies; `calculadora.py` calculates right-triangle dimensions and angles and plots a triangle with Matplotlib; `loteria.py` demonstrates random sampling and set intersection in an offline simulation.
+
+Install streamlit and matplotlib in a Python environment, then run each separately with `streamlit run python/analisador.py` (or substitute the other filename). Review empty token handling, Unicode character counts, angle conventions and duplicate-number validation. No prediction or betting service is provided. Preserve original course credits.
+
+## Previous documentation
+
 # Olá, tudo bem? Meu nome é Mariana Keiske, e desenvolvi estas três atividades utilizando a biblioteca Streamlit 📔
 
 # ATV 01 💡
